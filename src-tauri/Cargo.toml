@@ -1,6 +1,6 @@
 [package]
 name = "opensidian"
-version = "0.1.2"
+version = "0.1.3"
 description = "Opensidian - open-source note-taking app"
 authors = ["Markus Begerow"]
 license = "MIT"
