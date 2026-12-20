@@ -2,9 +2,9 @@
 name = "opensidian"
 version = "0.1.2"
 description = "Opensidian - open-source note-taking app"
-authors = []
-license = ""
-repository = ""
+authors = ["Markus Begerow"]
+license = "MIT"
+repository = "https://github.com/markusbegerow/opensidian"
 edition = "2021"
 
 [lib]
