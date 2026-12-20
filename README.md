@@ -7,7 +7,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.3-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-1.70+-CE422B?style=for-the-badge&logo=rust&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue?style=for-the-badge)
-![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <img alt="opensidian" src="https://github.com/user-attachments/assets/a08e3c9c-39d0-408b-93e3-a6caa95b57fe" />
 <img alt="opensidian_graph" src="https://github.com/user-attachments/assets/48c3ac18-7d51-42ea-9d95-13aa60581f0e" />
@@ -329,7 +329,20 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the GPL License - see the [LICENSE](LICENSE) file for details.
+Opensidian is open-source software licensed under the MIT License.
+
+Copyright (c) 2026 Markus Begerow.
+
+Personal and commercial use, modification, and redistribution
+are permitted under the terms of the MIT License.
+
+See the [LICENSE](LICENSE) file for the full license text.
+
+Third-party components remain subject to their respective
+licenses and copyright notices.
+
+Previously released versions remain available under their
+original license terms.
 
 ---
 
