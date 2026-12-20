@@ -3,7 +3,7 @@ name = "opensidian"
 version = "0.1.2"
 description = "Opensidian - open-source note-taking app"
 authors = []
-license = ""
+license = "MIT"
 repository = ""
 edition = "2021"
 
